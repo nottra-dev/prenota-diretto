@@ -29,4 +29,4 @@ Questa repository contiene la pagina di vendita del kit. Il prodotto viene conse
 
 ---
 
-Ideato e realizzato da **Nottra** · [Portfolio](https://Nottra.netlify.app/)
+Progetto open source di **Nottra** · [Sito](https://nottra.is-a.dev/)
